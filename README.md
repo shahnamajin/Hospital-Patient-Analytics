@@ -1,38 +1,91 @@
-# Hospital Patient Analytics Dashboard
+# 🏥 Hospital Patient Analytics Dashboard
 
-**Stack:** Python | Pandas | Seaborn | SQL | Power BI  
-**Dataset:** Synthea Synthetic EHR Records | 27,891 encounters | 2011–2022
+An interactive healthcare analytics dashboard built using **Power BI, Python, SQL, and Pandas** to analyze synthetic Electronic Health Records (EHR).
 
-## Project Overview
-Analyzed synthetic hospital patient encounter data to uncover visit patterns,
-department bottlenecks, peak hours, and insurance cost gaps.
+---
 
-## Key Findings
-- **27,891** total patient encounters across **6 encounter types**
-- **Inpatient** visits had the highest avg duration: **2,210 mins (~37 hrs)**
-- **Emergency** avg visit: **92 mins** | UrgentCare: **15 mins**
-- **Peak hour:** 9AM–11AM had the highest patient arrival volume
-- **Mondays and Tuesdays** were the busiest days of the week
-- Significant gap between total claim cost and payer coverage across insurers
+## 📌 Project Overview
 
-## Files
-| File | Description |
-|------|-------------|
-| `analysis.py` | Python EDA and visualization script |
-| `queries.sql` | SQL analytics queries |
-| `cleaned_encounters.csv` | Feature-engineered dataset |
-| `dashboard.png` | Multi-panel analytics dashboard |
+This project analyzes hospital encounter data to identify patient trends, waiting times, insurance coverage, and healthcare utilization using interactive Power BI visualizations.
 
-## How to Run
-```bash
-pip install pandas matplotlib seaborn
-python analysis.py
+---
+
+## 📊 Dashboard Features
+
+- 📈 Total Encounters
+- 👥 Total Patients
+- ⏱ Average Visit Duration
+- 🚨 Long Wait Cases (>60 mins)
+- 🕒 Patient Arrivals by Hour
+- 📅 Visits by Day of Week
+- 🩺 Encounter Type Distribution
+- 💰 Average Claim Cost vs Insurance Coverage by Payer
+- 🎛 Interactive Filters (Encounter Type, Year, Day of Week)
+
+---
+
+## 🛠 Technologies Used
+
+- Power BI
+- Python
+- SQL
+- Pandas
+- Matplotlib
+- Seaborn
+
+---
+
+## 📂 Dataset
+
+- Synthetic Hospital EHR Dataset
+- 2,320+ Patient Encounters
+- 465 Patients
+
+---
+
+## 📁 Project Files
+
+```
+Hospital-Patient-Analytics/
+│
+├── Dashboard_hospital.pbix
+├── Dashboard.png
+├── analysis.py
+├── queries.sql
+├── cleaned_encounters.csv
+└── README.md
 ```
 
-## Dashboard Preview
-![Dashboard](dashboard.png)
+---
 
-## Resume Bullet
-> Analyzed 27,891 synthetic hospital patient records (2011–2022) using Python and SQL;
-> built a multi-panel analytics dashboard revealing peak-hour patterns (9–11AM),
-> inpatient bottlenecks averaging 37hrs, and a $2,000+ insurance coverage gap across payers.
+## 📸 Dashboard Preview
+
+![Dashboard](Dashboard.png)
+
+---
+
+## 📈 Key Insights
+
+- Peak patient arrivals identified using hourly analysis.
+- Average visit duration monitored across encounter types.
+- Insurance claim costs compared with payer coverage.
+- Long waiting cases highlighted for operational improvement.
+- Interactive slicers enable filtering by year, encounter type, and day of week.
+
+---
+
+## 🚀 Future Improvements
+
+- Patient demographic analysis
+- Disease trend prediction
+- Readmission risk analysis
+- Geographic visualization of patient locations
+- Machine Learning integration
+
+---
+
+## 👨‍💻 Author
+
+**Hafis Muhammed Hilal**
+
+MCA Student | Data Analytics | Power BI | Python | SQL
