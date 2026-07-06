@@ -86,6 +86,6 @@ Hospital-Patient-Analytics/
 
 ## 👨‍💻 Author
 
-**Hafis Muhammed Hilal**
+**Shahna maji N**
 
 MCA Student | Data Analytics | Power BI | Python | SQL
